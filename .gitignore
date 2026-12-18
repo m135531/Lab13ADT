@@ -1,0 +1,9 @@
+# Compiled output
+bin/
+*.class
+
+# Eclipse / OS files that should not be shared
+.settings/
+.metadata/
+.DS_Store
+Thumbs.db
